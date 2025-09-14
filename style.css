@@ -1,0 +1,69 @@
+.social-heads{
+    display: flex;
+    justify-content: space-around;
+    gap: 1.5vw;
+    padding-left: 1%;
+}
+
+
+.s{
+    height: 30px;
+    width: 2vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.s:hover{
+    background-color: grey;
+}
+.navbar{
+    height: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    
+}
+*{
+box-sizing: content-box;
+}
+.search{
+    margin-right: 1vw;
+       height: 30px;
+    width: 2vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search:hover{
+    background-color: grey;
+}
+/* #one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 31.1vh;
+    background-color: aqua;
+
+} */
+/* .jane h1{
+    font-weight:650;
+    font-size: 48px;
+    letter-spacing: -0.1rem;
+    font-size: 3rem;
+
+    
+    
+} */
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Oswald";
+}
+body{
+    font-family: "Open sans";
+}
+p{
+    letter-spacing: 0;
+}
+.nav-man{
+   
+}
